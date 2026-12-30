@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/ritikashivhare09/leetcode_Solution/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/ritikashivhare09/leetcode_Solution/tree/master/0496-next-greater-element-i) |
 | [0705-design-hashset](https://github.com/ritikashivhare09/leetcode_Solution/tree/master/0705-design-hashset) |
+| [2974-minimum-number-game](https://github.com/ritikashivhare09/leetcode_Solution/tree/master/2974-minimum-number-game) |
 ## Hash Table
 |  |
 | ------- |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0016-3sum-closest](https://github.com/ritikashivhare09/leetcode_Solution/tree/master/0016-3sum-closest) |
 | [0088-merge-sorted-array](https://github.com/ritikashivhare09/leetcode_Solution/tree/master/0088-merge-sorted-array) |
+| [2974-minimum-number-game](https://github.com/ritikashivhare09/leetcode_Solution/tree/master/2974-minimum-number-game) |
 ## String
 |  |
 | ------- |
@@ -95,8 +97,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/ritikashivhare09/leetcode_Solution/tree/master/0258-add-digits) |
+| [2974-minimum-number-game](https://github.com/ritikashivhare09/leetcode_Solution/tree/master/2974-minimum-number-game) |
 ## Number Theory
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/ritikashivhare09/leetcode_Solution/tree/master/0258-add-digits) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [2974-minimum-number-game](https://github.com/ritikashivhare09/leetcode_Solution/tree/master/2974-minimum-number-game) |
 <!---LeetCode Topics End-->
