@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/ritikashivhare09/leetcode_Solution/tree/master/0002-add-two-numbers) |
 | [0066-plus-one](https://github.com/ritikashivhare09/leetcode_Solution/tree/master/0066-plus-one) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/ritikashivhare09/leetcode_Solution/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0258-add-digits](https://github.com/ritikashivhare09/leetcode_Solution/tree/master/0258-add-digits) |
 ## Binary Search
 |  |
 | ------- |
@@ -90,4 +91,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/ritikashivhare09/leetcode_Solution/tree/master/0496-next-greater-element-i) |
+## Simulation
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/ritikashivhare09/leetcode_Solution/tree/master/0258-add-digits) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/ritikashivhare09/leetcode_Solution/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
