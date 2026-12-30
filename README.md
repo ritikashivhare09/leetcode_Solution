@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/ritikashivhare09/leetcode_Solution/tree/master/0387-first-unique-character-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/ritikashivhare09/leetcode_Solution/tree/master/0496-next-greater-element-i) |
 | [0705-design-hashset](https://github.com/ritikashivhare09/leetcode_Solution/tree/master/0705-design-hashset) |
 ## Linked List
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/ritikashivhare09/leetcode_Solution/tree/master/0020-valid-parentheses) |
 | [0344-reverse-string](https://github.com/ritikashivhare09/leetcode_Solution/tree/master/0344-reverse-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/ritikashivhare09/leetcode_Solution/tree/master/0387-first-unique-character-in-a-string) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ritikashivhare09/leetcode_Solution/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1544-make-the-string-great](https://github.com/ritikashivhare09/leetcode_Solution/tree/master/1544-make-the-string-great) |
 | [1844-replace-all-digits-with-characters](https://github.com/ritikashivhare09/leetcode_Solution/tree/master/1844-replace-all-digits-with-characters) |
@@ -106,4 +108,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2974-minimum-number-game](https://github.com/ritikashivhare09/leetcode_Solution/tree/master/2974-minimum-number-game) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/ritikashivhare09/leetcode_Solution/tree/master/0387-first-unique-character-in-a-string) |
+## Counting
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/ritikashivhare09/leetcode_Solution/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
